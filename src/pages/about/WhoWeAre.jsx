@@ -70,8 +70,15 @@ const EXECS = [
   },
   {
     role: "Vice-President External",
+    name: "Allyson Wu",
+    meta: ["1st-year BMus Undergraduate Student", "Piano Performance"],
     email: EMAILS.vpExternal,
-    applyUrl: HIRING_URL,
+    bio: [
+        "Hello! My name is Allyson Wu (Ally), and I am a First-Year Piano Performance major at the UBC School of Music.",
+        "Originally from Sydney, Australia, my experiences lie in music performance, teaching and community engagement. Through these experiences, I have thoroughly enjoyed meeting people from all walks of life, learning from different backgrounds and cultures, and serving the communities around me through music and volunteering. ",
+        "I am very excited to serve as MUSA’s VP External this year and to help connect our community with new people and opportunities on and off campus. I look forward to meeting everyone and building connections for MUSA and its members. ",
+    ]
+    
   },
   {
     role: "Vice-President Student Resource",
@@ -131,6 +138,8 @@ const ELECTIONS_OFFICER = {
 
   ]
 };
+
+
 
 const MARKETING_DIRECTOR = {
   role: "Marketing Director",
